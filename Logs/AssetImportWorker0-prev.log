@@ -1,0 +1,2575 @@
+Using pre-set license
+Built from '2022.3/respin/2022.3.62f2-4af31df585-v2' branch; Version is '2022.3.62f2 (7670c08855a9) revision 7762112'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.22621) 64bit Professional' Language: 'zh' Physical Memory: 32453 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+D:\Tool\Unity\2022.3.62f2\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/Project/Unity/StarForce/StarForce
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+54293
+Successfully changed project path to: D:/Project/Unity/StarForce/StarForce
+D:/Project/Unity/StarForce/StarForce
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [209980]  Target information:
+
+Player connection [209980]  * "[IP] 192.168.20.25 [Port] 0 [Flags] 2 [Guid] 2150159918 [EditorId] 2150159918 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-BQT279R) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [209980] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [209980] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+Refreshing native plugins compatible for Editor in 34.46 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f2 (7670c08855a9)
+[Subsystems] Discovering subsystems at path D:/Tool/Unity/2022.3.62f2/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Project/Unity/StarForce/StarForce/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f82)
+    Vendor:   NVIDIA
+    VRAM:     3937 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'D:/Tool/Unity/2022.3.62f2/Editor/Data/Managed'
+Mono path[1] = 'D:/Tool/Unity/2022.3.62f2/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'D:/Tool/Unity/2022.3.62f2/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56896
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/Tool/Unity/2022.3.62f2/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.020334 seconds.
+- Loaded All Assemblies, in  0.429 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.268 seconds
+Domain Reload Profiling: 693ms
+	BeginReloadAssembly (155ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (37ms)
+	RebuildNativeTypeToScriptingClass (10ms)
+	initialDomainReloadingComplete (86ms)
+	LoadAllAssembliesAndSetupDomain (137ms)
+		LoadAssemblies (148ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (135ms)
+			TypeCache.Refresh (133ms)
+				TypeCache.ScanAssembly (118ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (1ms)
+	FinalizeReload (269ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (225ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (8ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (143ms)
+			ProcessInitializeOnLoadMethodAttributes (57ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.939 seconds
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 19.15 ms, found 3 plugins.
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.048 seconds
+Domain Reload Profiling: 2978ms
+	BeginReloadAssembly (200ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (21ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (1625ms)
+		LoadAssemblies (1545ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (213ms)
+			TypeCache.Refresh (185ms)
+				TypeCache.ScanAssembly (164ms)
+			ScanForSourceGeneratedMonoScriptInfo (19ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1049ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (892ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (14ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (119ms)
+			ProcessInitializeOnLoadAttributes (710ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (21ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.46 seconds
+Refreshing native plugins compatible for Editor in 17.53 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3727 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 28 unused Assets / (56.1 KB). Loaded Objects now: 4202.
+Memory consumption went from 131.6 MB to 131.6 MB.
+Total: 3.213500 ms (FindLiveObjects: 0.333300 ms CreateObjectMapping: 0.307700 ms MarkObjects: 2.468900 ms  DeleteObjects: 0.102700 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 279917.377869 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle
+  artifactKey: Guid(0f5eae6da78f49746a830143ab9d6168) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle using Guid(0f5eae6da78f49746a830143ab9d6168) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '73e65d0f03f8cb60954d7e1221e9c924') in 0.006840 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/Ability.cs
+  artifactKey: Guid(30fb9e7a612480c45aca4438207c6170) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/Ability.cs using Guid(30fb9e7a612480c45aca4438207c6170) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '0aac862d59817ea1b2663224125d69d3') in 0.000981 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1949.272078 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/ProjectileAbility.cs
+  artifactKey: Guid(88a86ebc6bec74c49baf3674b54e54f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/ProjectileAbility.cs using Guid(88a86ebc6bec74c49baf3674b54e54f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'c2b0736e78c96437824a0be6cd5438e7') in 0.000837 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 13.429111 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/New Folder
+  artifactKey: Guid(045f98387a9af3f4dacacd96af8cbe66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/New Folder using Guid(045f98387a9af3f4dacacd96af8cbe66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'a3cb6b707373d1a69d7ea30de150156e') in 0.000832 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.198490 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile
+  artifactKey: Guid(045f98387a9af3f4dacacd96af8cbe66) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile using Guid(045f98387a9af3f4dacacd96af8cbe66) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '4cc4b80a2804ff9cb24e5d9e51cb5c6f') in 0.000568 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.520918 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile/Projectile.cs
+  artifactKey: Guid(fd3b487da18cf49419fec4c3bd082a6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile/Projectile.cs using Guid(fd3b487da18cf49419fec4c3bd082a6a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'fd51563660d8d396394db36370e1d4e7') in 0.000694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.871137 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile/NewBehaviourScript.cs
+  artifactKey: Guid(3e09cf67793149b4b835929223d69b15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Projectile/NewBehaviourScript.cs using Guid(3e09cf67793149b4b835929223d69b15) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '00af08128f25cfb929bb9364b9a3e8ef') in 0.001954 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1197.286929 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/SkillConfig.cs
+  artifactKey: Guid(fd576fc340476ad4abed822f9e2faeba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/SkillConfig.cs using Guid(fd576fc340476ad4abed822f9e2faeba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '39153cce53444926a08012f03dc034ed') in 0.000744 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.934756 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/ProjectileAbility.cs
+  artifactKey: Guid(88a86ebc6bec74c49baf3674b54e54f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/Battle/Skill/ProjectileAbility.cs using Guid(88a86ebc6bec74c49baf3674b54e54f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'efa773d7ae584c7a89d47d7fce779c03') in 0.001101 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  1.002 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.474 seconds
+Domain Reload Profiling: 3470ms
+	BeginReloadAssembly (268ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (15ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (82ms)
+	RebuildCommonClasses (36ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (637ms)
+		LoadAssemblies (675ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (78ms)
+			TypeCache.Refresh (45ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (19ms)
+			ResolveRequiredComponents (13ms)
+	FinalizeReload (2475ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (436ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (98ms)
+			ProcessInitializeOnLoadAttributes (282ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (16ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (17ms)
+Refreshing native plugins compatible for Editor in 14.86 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3718 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (31.1 KB). Loaded Objects now: 4203.
+Memory consumption went from 130.6 MB to 130.6 MB.
+Total: 6.299000 ms (FindLiveObjects: 0.207800 ms CreateObjectMapping: 0.089800 ms MarkObjects: 5.792200 ms  DeleteObjects: 0.208300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 49097.165711 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem
+  artifactKey: Guid(83d0019ad27596d48b3ef30a1a4cc261) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem using Guid(83d0019ad27596d48b3ef30a1a4cc261) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd1f31e99d1e56a234df04494d7c67fb3') in 0.002667 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.612901 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core
+  artifactKey: Guid(93be0c0390141ee4f832c82b9bc32a10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core using Guid(93be0c0390141ee4f832c82b9bc32a10) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'aaf9810f849fdf6ae4f34a81e710afa0') in 0.000567 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.137107 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units
+  artifactKey: Guid(21120a521a815d548aeffb6f2f68b340) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units using Guid(21120a521a815d548aeffb6f2f68b340) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'f2839e7ef72822e0d30eea40e1b493dd') in 0.001565 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.834003 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities
+  artifactKey: Guid(f952e4e3a8c5db34cb4b915a3ebdc2ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities using Guid(f952e4e3a8c5db34cb4b915a3ebdc2ca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'f65b9ec7b32a4456a706115dd94b7d4d') in 0.000528 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 10.343981 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem
+  artifactKey: Guid(9f01d24237d4e364b97fab1e675c9b17) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem using Guid(9f01d24237d4e364b97fab1e675c9b17) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '0879b94989ebb630f851e072ccc6d760') in 0.000731 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.197457 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects
+  artifactKey: Guid(4c02ef247eef1b04bab77c8e7ae17438) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects using Guid(4c02ef247eef1b04bab77c8e7ae17438) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '23e313b0d8ceccc9ad04f6a12ba1c860') in 0.000819 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 7.339665 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI
+  artifactKey: Guid(06a08c1629bcc114284316240c38838e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI using Guid(06a08c1629bcc114284316240c38838e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '0bab283f5fedcb2422e53db5e3051079') in 0.000595 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.700442 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI
+  artifactKey: Guid(ad8f1e151403ef94b893c99b3c480ba3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI using Guid(ad8f1e151403ef94b893c99b3c480ba3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '243cd1741414479192a60749234d0f8d') in 0.000912 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.158191 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals
+  artifactKey: Guid(ac5107d696968eb43a15974a129ba758) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals using Guid(ac5107d696968eb43a15974a129ba758) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '6f465571cc0b24269aeaf50df5c72be0') in 0.000539 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 356.288881 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Enums.cs
+  artifactKey: Guid(78ff3c136d3578842a2146c2bd6af12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Enums.cs using Guid(78ff3c136d3578842a2146c2bd6af12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'b4bad014793db46b4efcdbbfb0201932') in 0.000644 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.753 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.446 seconds
+Domain Reload Profiling: 3197ms
+	BeginReloadAssembly (168ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (41ms)
+	LoadAllAssembliesAndSetupDomain (504ms)
+		LoadAssemblies (580ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (28ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (2447ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (477ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (328ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 14.11 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3719 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4207.
+Memory consumption went from 130.6 MB to 130.6 MB.
+Total: 2.354700 ms (FindLiveObjects: 0.204500 ms CreateObjectMapping: 0.090700 ms MarkObjects: 2.013200 ms  DeleteObjects: 0.045300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: e16cde2ef2bf6364ae338809911d219d -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 6a9a17f3ae458a3491736caf36aced64 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.615 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.179 seconds
+Domain Reload Profiling: 1791ms
+	BeginReloadAssembly (157ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (381ms)
+		LoadAssemblies (452ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1179ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (405ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (268ms)
+			ProcessInitializeOnLoadMethodAttributes (19ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 16.69 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3720 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4210.
+Memory consumption went from 130.9 MB to 130.9 MB.
+Total: 4.419000 ms (FindLiveObjects: 0.261900 ms CreateObjectMapping: 0.257600 ms MarkObjects: 3.838300 ms  DeleteObjects: 0.060300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: d69e431cf066d23543e858e1119c265b -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 49.652344 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Configs.cs
+  artifactKey: Guid(7f89b77e54c85b047a15dfc1df22a299) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Configs.cs using Guid(7f89b77e54c85b047a15dfc1df22a299) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '8d8f8956a3fcfc3aac144089e58dc8a9') in 0.002587 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.613 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.333 seconds
+Domain Reload Profiling: 1943ms
+	BeginReloadAssembly (159ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (33ms)
+	LoadAllAssembliesAndSetupDomain (369ms)
+		LoadAssemblies (438ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (35ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1333ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (450ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (13ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (285ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Script is not up to date after domain reload: guid(1b930f637f2714e49bc928f98fd8caec) path("Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/NewBehaviourScript.cs") state(2)
+Refreshing native plugins compatible for Editor in 13.36 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3720 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4214.
+Memory consumption went from 130.7 MB to 130.6 MB.
+Total: 3.057700 ms (FindLiveObjects: 0.286300 ms CreateObjectMapping: 0.166200 ms MarkObjects: 2.555900 ms  DeleteObjects: 0.048100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: e7adcae0ee3299f204edf2c0fe92adc9 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.605 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.300 seconds
+Domain Reload Profiling: 1901ms
+	BeginReloadAssembly (158ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (367ms)
+		LoadAssemblies (439ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1300ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (441ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (6ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (300ms)
+			ProcessInitializeOnLoadMethodAttributes (21ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 12.79 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3722 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4218.
+Memory consumption went from 130.9 MB to 130.9 MB.
+Total: 2.597400 ms (FindLiveObjects: 0.223300 ms CreateObjectMapping: 0.100600 ms MarkObjects: 2.211100 ms  DeleteObjects: 0.060700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: d2476e0cbad211e50cbdb51c32b94fe3 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 48.068175 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Enums.cs
+  artifactKey: Guid(78ff3c136d3578842a2146c2bd6af12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Enums.cs using Guid(78ff3c136d3578842a2146c2bd6af12e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'b231ecd2251b7c68483f56943c4323e8') in 0.004716 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.770 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.194 seconds
+Domain Reload Profiling: 1960ms
+	BeginReloadAssembly (289ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (20ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (44ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (38ms)
+	LoadAllAssembliesAndSetupDomain (384ms)
+		LoadAssemblies (495ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (29ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1195ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (410ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (85ms)
+			ProcessInitializeOnLoadAttributes (280ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 11.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3720 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (30.6 KB). Loaded Objects now: 4220.
+Memory consumption went from 130.7 MB to 130.6 MB.
+Total: 2.156500 ms (FindLiveObjects: 0.205800 ms CreateObjectMapping: 0.081200 ms MarkObjects: 1.831400 ms  DeleteObjects: 0.037200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: e7adcae0ee3299f204edf2c0fe92adc9 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 787.700548 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Utilities.cs
+  artifactKey: Guid(1b930f637f2714e49bc928f98fd8caec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Utilities.cs using Guid(1b930f637f2714e49bc928f98fd8caec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '6b2b1922a971ee465f5e603b1c233243') in 0.004062 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.639 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.409 seconds
+Domain Reload Profiling: 2045ms
+	BeginReloadAssembly (182ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (35ms)
+	RebuildCommonClasses (34ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (43ms)
+	LoadAllAssembliesAndSetupDomain (367ms)
+		LoadAssemblies (448ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1409ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (474ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (104ms)
+			ProcessInitializeOnLoadAttributes (322ms)
+			ProcessInitializeOnLoadMethodAttributes (24ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 13.52 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3721 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4224.
+Memory consumption went from 130.7 MB to 130.6 MB.
+Total: 3.083200 ms (FindLiveObjects: 0.196400 ms CreateObjectMapping: 0.087800 ms MarkObjects: 2.747400 ms  DeleteObjects: 0.050800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 7417c1b06ced1cf2adcb2500a968ff18 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 12.549925 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Utilities.cs
+  artifactKey: Guid(1b930f637f2714e49bc928f98fd8caec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Utilities.cs using Guid(1b930f637f2714e49bc928f98fd8caec) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '18cbfc1968694ea254034681aba3ef21') in 0.002625 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.042953 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Unit.cs
+  artifactKey: Guid(81671ed3e45ed9641b8d011fc18413c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Unit.cs using Guid(81671ed3e45ed9641b8d011fc18413c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd05c86a75788c94904cc1e3f36e9c89c') in 0.000711 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.346335 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Player.cs
+  artifactKey: Guid(eadaeb1e9a3d0ec4a8addf113c495333) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Player.cs using Guid(eadaeb1e9a3d0ec4a8addf113c495333) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'daa50cf8a6e639ba572fe945c34c450b') in 0.001194 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.893403 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Enemy.cs
+  artifactKey: Guid(2970e07f25bad244fb33230b9fd06eca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Enemy.cs using Guid(2970e07f25bad244fb33230b9fd06eca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'c06964fc535f77cc0ed9b67041f50c8a') in 0.001492 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.972839 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Summon.cs
+  artifactKey: Guid(31dd51cb8372ccc4da9ab1df83735479) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Summon.cs using Guid(31dd51cb8372ccc4da9ab1df83735479) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'a8886e73141545c59945e231dfdeaa5b') in 0.000804 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.663 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.269 seconds
+Domain Reload Profiling: 1930ms
+	BeginReloadAssembly (218ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (12ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (357ms)
+		LoadAssemblies (469ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (29ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (3ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1270ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (450ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (308ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Script is not up to date after domain reload: guid(e85f35912f1d6ba4ab6a7639dc34eddc) path("Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/NewBehaviourScript.cs") state(2)
+Refreshing native plugins compatible for Editor in 43.59 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3725 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4231.
+Memory consumption went from 130.7 MB to 130.7 MB.
+Total: 2.494600 ms (FindLiveObjects: 0.195200 ms CreateObjectMapping: 0.092600 ms MarkObjects: 2.155100 ms  DeleteObjects: 0.050800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: bb4c5e436a2071aa6fe5c62c2192db56 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.583 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.281 seconds
+Domain Reload Profiling: 1861ms
+	BeginReloadAssembly (155ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (6ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (356ms)
+		LoadAssemblies (421ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (33ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1281ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (434ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (292ms)
+			ProcessInitializeOnLoadMethodAttributes (23ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 16.25 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3727 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4235.
+Memory consumption went from 131.0 MB to 131.0 MB.
+Total: 2.595700 ms (FindLiveObjects: 0.190600 ms CreateObjectMapping: 0.089700 ms MarkObjects: 2.260600 ms  DeleteObjects: 0.053700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 58106dcfca0553bc3d3507e75c55a416 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 20.244287 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/NewBehaviourScript.cs
+  artifactKey: Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/NewBehaviourScript.cs using Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '0bf1f1240d608a01d32efd3bb4ab2a42') in 0.002099 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.028568 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem.cs
+  artifactKey: Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem.cs using Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '24f4aeeb4e2165e32a83b90cb154791a') in 0.000732 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.270720 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilityTypes.cs
+  artifactKey: Guid(9464f5ffe22c9e842aadd15b9b0d1ca9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilityTypes.cs using Guid(9464f5ffe22c9e842aadd15b9b0d1ca9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '646213c5a736b37286b721dcf198a721') in 0.000651 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.101640 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/SkillConfigs.cs
+  artifactKey: Guid(6d4e8c44a61cc5d45b21ed174ea38e49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/SkillConfigs.cs using Guid(6d4e8c44a61cc5d45b21ed174ea38e49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '861a4086facbcda5f0bec6754694bf4f') in 0.000980 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.618 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.242 seconds
+Domain Reload Profiling: 1856ms
+	BeginReloadAssembly (164ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (35ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (366ms)
+		LoadAssemblies (438ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1242ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (435ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (96ms)
+			ProcessInitializeOnLoadAttributes (295ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Script is not up to date after domain reload: guid(2b4e0725ad98a6445a914c7324e79983) path("Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem/DamageCalculator.cs") state(2)
+Refreshing native plugins compatible for Editor in 13.46 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3728 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4240.
+Memory consumption went from 130.8 MB to 130.8 MB.
+Total: 3.385100 ms (FindLiveObjects: 0.287000 ms CreateObjectMapping: 0.171500 ms MarkObjects: 2.871000 ms  DeleteObjects: 0.054400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 7f13ec02113920e0daefe8ff0dadbdc2 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.593 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.229 seconds
+Domain Reload Profiling: 1820ms
+	BeginReloadAssembly (158ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (362ms)
+		LoadAssemblies (428ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (13ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1230ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (401ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (90ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 13.84 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3730 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4244.
+Memory consumption went from 131.1 MB to 131.1 MB.
+Total: 2.164300 ms (FindLiveObjects: 0.272700 ms CreateObjectMapping: 0.092200 ms MarkObjects: 1.759300 ms  DeleteObjects: 0.039100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 4ca0aea2bb449ff60c2ed50f81f7d01e -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 107.080174 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem/DOTSystem.cs
+  artifactKey: Guid(c82115047d18f6447bbc61908599e754) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem/DOTSystem.cs using Guid(c82115047d18f6447bbc61908599e754) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'caaff9e93b55df0b16c75529446e4450') in 0.001935 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.815074 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem/ResistanceSystem.cs
+  artifactKey: Guid(1aeff1c626b4b414f90263794fd10e8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageSystem/ResistanceSystem.cs using Guid(1aeff1c626b4b414f90263794fd10e8e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '06fe883e931003cad830e19ad910e6c6') in 0.025801 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.614 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.305 seconds
+Domain Reload Profiling: 1916ms
+	BeginReloadAssembly (165ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (375ms)
+		LoadAssemblies (448ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (30ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1306ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (505ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (344ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Script is not up to date after domain reload: guid(451168f81aa8c094f94a95f7a6a707cf) path("Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/NewBehaviourScript.cs") state(2)
+Refreshing native plugins compatible for Editor in 12.86 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3731 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4249.
+Memory consumption went from 130.9 MB to 130.8 MB.
+Total: 2.545600 ms (FindLiveObjects: 0.367500 ms CreateObjectMapping: 0.205800 ms MarkObjects: 1.917200 ms  DeleteObjects: 0.053800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 2143ab3941e88909a5030f541f9c6d90 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 15.849846 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/NewBehaviourScript.cs
+  artifactKey: Guid(451168f81aa8c094f94a95f7a6a707cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/NewBehaviourScript.cs using Guid(451168f81aa8c094f94a95f7a6a707cf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd81ff2de3f6f1a7757c8cc6da39df505') in 0.002188 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.610 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.205 seconds
+Domain Reload Profiling: 1813ms
+	BeginReloadAssembly (162ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (368ms)
+		LoadAssemblies (457ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (15ms)
+			TypeCache.Refresh (5ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1205ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (408ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (278ms)
+			ProcessInitializeOnLoadMethodAttributes (19ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 12.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3731 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4252.
+Memory consumption went from 130.9 MB to 130.8 MB.
+Total: 2.135000 ms (FindLiveObjects: 0.197000 ms CreateObjectMapping: 0.077700 ms MarkObjects: 1.818500 ms  DeleteObjects: 0.041100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 2143ab3941e88909a5030f541f9c6d90 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 17.430888 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/StatusEffectSystem.cs
+  artifactKey: Guid(48db66d58d0ba854b8429228cd2746ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/StatusEffectSystem.cs using Guid(48db66d58d0ba854b8429228cd2746ad) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'ae7dbe8c522479182914cb0f52f4d462') in 0.002380 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.922445 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/EffectTypes.cs
+  artifactKey: Guid(7b935c25c3b2bcc48b7cfa4c9ea42077) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/EffectTypes.cs using Guid(7b935c25c3b2bcc48b7cfa4c9ea42077) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'da67557b1988d26769080dfb25e095be') in 0.000676 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.598 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.178 seconds
+Domain Reload Profiling: 1772ms
+	BeginReloadAssembly (151ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (31ms)
+	LoadAllAssembliesAndSetupDomain (376ms)
+		LoadAssemblies (428ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (40ms)
+			TypeCache.Refresh (16ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (13ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1178ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (407ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (94ms)
+			ProcessInitializeOnLoadAttributes (270ms)
+			ProcessInitializeOnLoadMethodAttributes (19ms)
+			AfterProcessingInitializeOnLoad (8ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 12.07 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3733 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4257.
+Memory consumption went from 130.9 MB to 130.9 MB.
+Total: 5.598600 ms (FindLiveObjects: 0.258900 ms CreateObjectMapping: 0.193000 ms MarkObjects: 5.077400 ms  DeleteObjects: 0.068200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 2add86d2eb444ead33fbf5d22c6fb9cc -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 12.154186 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/BuffConfigs.cs
+  artifactKey: Guid(b03be4ef566c80e468ed37d422f12fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffects/BuffConfigs.cs using Guid(b03be4ef566c80e468ed37d422f12fa6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '12f80a8e6f7deece2bfeded9d75a04b8') in 0.003530 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.590 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.490 seconds
+Domain Reload Profiling: 2078ms
+	BeginReloadAssembly (156ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (27ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (362ms)
+		LoadAssemblies (428ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (32ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1491ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (432ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (99ms)
+			ProcessInitializeOnLoadAttributes (292ms)
+			ProcessInitializeOnLoadMethodAttributes (19ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Refreshing native plugins compatible for Editor in 14.27 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3734 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4261.
+Memory consumption went from 130.9 MB to 130.9 MB.
+Total: 2.837600 ms (FindLiveObjects: 0.234100 ms CreateObjectMapping: 0.117300 ms MarkObjects: 2.432400 ms  DeleteObjects: 0.052800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 641cbfef5875aa2262e0aa8d926e123a -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 13.781107 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/AIController.cs
+  artifactKey: Guid(cfc211bfa7def374791d7eaca52b1c36) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/AIController.cs using Guid(cfc211bfa7def374791d7eaca52b1c36) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'aff1fef9b79afe2322011a321c6d15e8') in 0.002121 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.832577 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/Behaviors.cs
+  artifactKey: Guid(e8adb638ad1a6c8418e5b8c10c05a811) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/Behaviors.cs using Guid(e8adb638ad1a6c8418e5b8c10c05a811) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'e0d339cd2ea41448cc52236387740c08') in 0.001407 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 4.840775 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/States.cs
+  artifactKey: Guid(ed69478c4b30a464dadd9913735b5cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AI/States.cs using Guid(ed69478c4b30a464dadd9913735b5cdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '8ad898d54ecfcff8a13cc34384d14c5f') in 0.000786 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.176746 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/HealthBar.cs
+  artifactKey: Guid(69a0bbf872d1b7d45abd4aacff8dbf58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/HealthBar.cs using Guid(69a0bbf872d1b7d45abd4aacff8dbf58) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '1279834e3235fbca003ccfdaf9cbc922') in 0.001364 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.060556 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/SkillBar.cs
+  artifactKey: Guid(fc3da7756232e564face0470366c2981) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/SkillBar.cs using Guid(fc3da7756232e564face0470366c2981) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '49a4d2a86369826574d63400aea9c816') in 0.001466 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.062421 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/BuffDisplay.cs
+  artifactKey: Guid(ec0a76a0ce3f0274ba9affe80be3f45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UI/BuffDisplay.cs using Guid(ec0a76a0ce3f0274ba9affe80be3f45e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '505682ac87dc64693cad1f295b57cfcc') in 0.001486 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 6.063248 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/VFXManager.cs
+  artifactKey: Guid(60df39c0f679480409dc8a9bf2f65c0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/VFXManager.cs using Guid(60df39c0f679480409dc8a9bf2f65c0f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'ae49413c5e21c6206344b8474d23288d') in 0.000698 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.715 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.166 seconds
+Domain Reload Profiling: 1877ms
+	BeginReloadAssembly (214ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (8ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (50ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (398ms)
+		LoadAssemblies (512ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (27ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (9ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1167ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (412ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (91ms)
+			ProcessInitializeOnLoadAttributes (281ms)
+			ProcessInitializeOnLoadMethodAttributes (18ms)
+			AfterProcessingInitializeOnLoad (10ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 10.85 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3741 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4271.
+Memory consumption went from 131.1 MB to 131.1 MB.
+Total: 2.377600 ms (FindLiveObjects: 0.210500 ms CreateObjectMapping: 0.088600 ms MarkObjects: 2.036200 ms  DeleteObjects: 0.041200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: b2d462efe418334d9428d034e82c2826 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 11.145490 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/Projectiles.cs
+  artifactKey: Guid(545d74ad422787f419c8f5e7b5ccd713) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/Projectiles.cs using Guid(545d74ad422787f419c8f5e7b5ccd713) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'baa3e725c6906adc3fb51cb02d904e98') in 0.002790 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 5.790105 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/StatusEffects.cs
+  artifactKey: Guid(9bd5e08f475ecd94a9f5ea62a9a1e758) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/StatusEffects.cs using Guid(9bd5e08f475ecd94a9f5ea62a9a1e758) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'f7af05e53b6e7a436e362d7813068950') in 0.000643 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.619 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.242 seconds
+Domain Reload Profiling: 1858ms
+	BeginReloadAssembly (165ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (29ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (378ms)
+		LoadAssemblies (448ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (31ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (10ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1242ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (424ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (10ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (92ms)
+			ProcessInitializeOnLoadAttributes (289ms)
+			ProcessInitializeOnLoadMethodAttributes (20ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Refreshing native plugins compatible for Editor in 16.65 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3743 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4276.
+Memory consumption went from 131.1 MB to 131.1 MB.
+Total: 3.349400 ms (FindLiveObjects: 0.239600 ms CreateObjectMapping: 0.102200 ms MarkObjects: 2.953400 ms  DeleteObjects: 0.052900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Projectiles.cs: 610de3e750e242479d02359afe5a3d82 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:scripting/monoscript/fileName/StatusEffects.cs: e18fb7de8ca80a09ad090ba276ba4168 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: dcb7ba4efe32d3a6c363f5d503d18180 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 10.709988 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/StatusEffects.cs
+  artifactKey: Guid(9bd5e08f475ecd94a9f5ea62a9a1e758) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Visuals/StatusEffects.cs using Guid(9bd5e08f475ecd94a9f5ea62a9a1e758) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '956dd7ab555146808c683dec28607d0c') in 0.002617 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8362.855495 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Unit.cs
+  artifactKey: Guid(81671ed3e45ed9641b8d011fc18413c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Unit.cs using Guid(81671ed3e45ed9641b8d011fc18413c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '4579ac9f7ea2e141060c9158ba2ad300') in 0.000711 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.454334 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Player.cs
+  artifactKey: Guid(eadaeb1e9a3d0ec4a8addf113c495333) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Player.cs using Guid(eadaeb1e9a3d0ec4a8addf113c495333) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'a5c6b4c6de17ce392a2a243cc101a9c2') in 0.000993 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 142.444583 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Enemy.cs
+  artifactKey: Guid(2970e07f25bad244fb33230b9fd06eca) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Units/Enemy.cs using Guid(2970e07f25bad244fb33230b9fd06eca) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '198ef40cff7a2fa0f5e1d45ebe499c88') in 0.000807 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 132.658920 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem.cs
+  artifactKey: Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem.cs using Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'e2fbc187ef3e7d2ad99461a336162f37') in 0.000856 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 79.680577 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/New Folder
+  artifactKey: Guid(cf9b5691a399f4148ac391d59490c5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/New Folder using Guid(cf9b5691a399f4148ac391d59490c5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '5cd1f72920e538385127431783c3ab92') in 0.000750 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.130712 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem
+  artifactKey: Guid(cf9b5691a399f4148ac391d59490c5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem using Guid(cf9b5691a399f4148ac391d59490c5a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '1aaf6fc57246daa9de32642f2933ecaa') in 0.000588 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.262444 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/Ability.cs
+  artifactKey: Guid(49968096eae17424f8492572746d6834) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/Ability.cs using Guid(49968096eae17424f8492572746d6834) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '38dd89c2478dd7d826273c0843cecd2c') in 0.000721 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 65.786747 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/MeleeAbility.cs
+  artifactKey: Guid(36d739d7a958a504cbc11fe7eeee804f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/MeleeAbility.cs using Guid(36d739d7a958a504cbc11fe7eeee804f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '2e40bda141ea9d5aec32dab903c24166') in 0.001096 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 23.997694 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/ProjectileAbility.cs
+  artifactKey: Guid(bcbd933186bb3e04bbd7a48e97e03cd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/ProjectileAbility.cs using Guid(bcbd933186bb3e04bbd7a48e97e03cd8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'f438decf87242e9fec8459a057ec4bbb') in 0.001122 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 366.406305 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/AOEAbility.cs
+  artifactKey: Guid(14446c3ec39151046b75a15b7c23bedc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/AOEAbility.cs using Guid(14446c3ec39151046b75a15b7c23bedc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '80a471df51171bb8b4ad3c204a75cb48') in 0.000960 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 29.436689 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/ChannelingAbility.cs
+  artifactKey: Guid(d88b3ab8e9498054588f0a03898fda1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/ChannelingAbility.cs using Guid(d88b3ab8e9498054588f0a03898fda1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '4a332c3ef7fed7264d8359ff435ec9d3') in 0.000712 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 27.646491 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/SummonAbility.cs
+  artifactKey: Guid(4fe069cdb40fffc419bc244a33951ac7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/SummonAbility.cs using Guid(4fe069cdb40fffc419bc244a33951ac7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'afd06cf3a5e61ababf14a6e6ce595c37') in 0.001160 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 49.720771 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/HealingAbility.cs
+  artifactKey: Guid(df639993ac677f342bc3a6b7b4c3facc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/HealingAbility.cs using Guid(df639993ac677f342bc3a6b7b4c3facc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '721fae0039ed6d0372a2e62e28ae973c') in 0.001078 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 256.121485 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/BuffAbility.cs
+  artifactKey: Guid(78dc5b2704b4c6d4bb3cc2736a051e27) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/BuffAbility.cs using Guid(78dc5b2704b4c6d4bb3cc2736a051e27) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'c6086ab9022271e1229bfe94d38701ac') in 0.001016 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 33.378968 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/DebuffAbility.cs
+  artifactKey: Guid(761cc2189c2656a4a990194110c056d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/DebuffAbility.cs using Guid(761cc2189c2656a4a990194110c056d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'd911b5bbb709dd557b6ea02b7a919de6') in 0.001595 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.870772 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/TeleportAbility.cs
+  artifactKey: Guid(ce16c72271f0a4143b94b663b8f8f315) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/TeleportAbility.cs using Guid(ce16c72271f0a4143b94b663b8f8f315) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '496656a45674e656ad28e86ee173557a') in 0.000683 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 249.099699 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/PassiveAbility.cs
+  artifactKey: Guid(6775d3d2a1f09ca48beae4149eeffd65) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/PassiveAbility.cs using Guid(6775d3d2a1f09ca48beae4149eeffd65) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '51738ca59bbd3d45b2d5eb2a06d83dd2') in 0.001108 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 30.141885 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/SkillConfigs.cs
+  artifactKey: Guid(6d4e8c44a61cc5d45b21ed174ea38e49) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/SkillConfigs.cs using Guid(6d4e8c44a61cc5d45b21ed174ea38e49) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '960ab67bf0438b8a993f0174c33efd89') in 0.000965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 39.400232 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/ExampleSkillConfigs.cs
+  artifactKey: Guid(284064cf0ad7b424c8edd7867c3453e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/ExampleSkillConfigs.cs using Guid(284064cf0ad7b424c8edd7867c3453e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'df3f94966517589194c741cf6dc16ca4') in 0.000748 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 180.421082 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Interfaces.cs
+  artifactKey: Guid(8c1ee10df1735f541aee337cf71a0bf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Core/Interfaces.cs using Guid(8c1ee10df1735f541aee337cf71a0bf9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '76d7db1807affd74323c1049e496a6ba') in 0.000824 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 477.619227 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/Ability.cs
+  artifactKey: Guid(49968096eae17424f8492572746d6834) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/Ability.cs using Guid(49968096eae17424f8492572746d6834) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '747f3f6ad2b392de51eb6aa0083bc9d4') in 0.000882 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1.102899 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/AbilitySystem.cs
+  artifactKey: Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Abilities/AbilitySystem/AbilitySystem.cs using Guid(e85f35912f1d6ba4ab6a7639dc34eddc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'ffb70fa267ab77f02299b2d5cec0c276') in 0.000683 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.796 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.369 seconds
+Domain Reload Profiling: 3163ms
+	BeginReloadAssembly (166ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (30ms)
+	RebuildCommonClasses (38ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (34ms)
+	LoadAllAssembliesAndSetupDomain (542ms)
+		LoadAssemblies (617ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (28ms)
+			TypeCache.Refresh (12ms)
+				TypeCache.ScanAssembly (5ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (2370ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (493ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (11ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (334ms)
+			ProcessInitializeOnLoadMethodAttributes (22ms)
+			AfterProcessingInitializeOnLoad (12ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Refreshing native plugins compatible for Editor in 10.34 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3718 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 48 unused Assets / (42.9 KB). Loaded Objects now: 4254.
+Memory consumption went from 130.7 MB to 130.7 MB.
+Total: 5.969900 ms (FindLiveObjects: 0.269300 ms CreateObjectMapping: 0.112800 ms MarkObjects: 5.516400 ms  DeleteObjects: 0.070400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Projectiles.cs: 610de3e750e242479d02359afe5a3d82 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:scripting/monoscript/fileName/StatusEffects.cs: e18fb7de8ca80a09ad090ba276ba4168 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 952.829700 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Enums.cs
+  artifactKey: Guid(a16d8e5609560fb42af1c085ab1a855b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Enums.cs using Guid(a16d8e5609560fb42af1c085ab1a855b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '247462c8ce18a3ced3e9b577227dd912') in 0.002377 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.632 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.246 seconds
+Domain Reload Profiling: 1876ms
+	BeginReloadAssembly (166ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (7ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (30ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (388ms)
+		LoadAssemblies (468ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (27ms)
+			TypeCache.Refresh (11ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (8ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1247ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (452ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (89ms)
+			ProcessInitializeOnLoadAttributes (312ms)
+			ProcessInitializeOnLoadMethodAttributes (27ms)
+			AfterProcessingInitializeOnLoad (11ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 13.81 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3719 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.1 KB). Loaded Objects now: 4258.
+Memory consumption went from 130.7 MB to 130.7 MB.
+Total: 2.287000 ms (FindLiveObjects: 0.227100 ms CreateObjectMapping: 0.091500 ms MarkObjects: 1.923600 ms  DeleteObjects: 0.044000 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Projectiles.cs: 610de3e750e242479d02359afe5a3d82 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:scripting/monoscript/fileName/StatusEffects.cs: e18fb7de8ca80a09ad090ba276ba4168 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 4be45646b13b6e354e52b30ce48d895b -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 17.292929 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Interfaces.cs
+  artifactKey: Guid(60ecb25c2966d6544a4c7ae61a92f009) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Interfaces.cs using Guid(60ecb25c2966d6544a4c7ae61a92f009) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'fee9c4990446cf5e5702f3bedce299c9') in 0.003085 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.816 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.891 seconds
+Domain Reload Profiling: 2704ms
+	BeginReloadAssembly (185ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (39ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (35ms)
+	LoadAllAssembliesAndSetupDomain (545ms)
+		LoadAssemblies (613ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (49ms)
+			TypeCache.Refresh (20ms)
+				TypeCache.ScanAssembly (8ms)
+			ScanForSourceGeneratedMonoScriptInfo (16ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1892ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (623ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (150ms)
+			ProcessInitializeOnLoadAttributes (394ms)
+			ProcessInitializeOnLoadMethodAttributes (41ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+Refreshing native plugins compatible for Editor in 35.71 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3720 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (30.0 KB). Loaded Objects now: 4262.
+Memory consumption went from 130.8 MB to 130.7 MB.
+Total: 4.011400 ms (FindLiveObjects: 0.619500 ms CreateObjectMapping: 0.271800 ms MarkObjects: 3.055400 ms  DeleteObjects: 0.063700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Projectiles.cs: 610de3e750e242479d02359afe5a3d82 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:scripting/monoscript/fileName/StatusEffects.cs: e18fb7de8ca80a09ad090ba276ba4168 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:scripting/monoscript/fileName/Interfaces.cs: c35d4e990ea578ebda5a570fc6acc35b -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/precompiled-assembly-types:UnityGameFramework.Runtime: 7a0ef9e05d8ebb15b8127fdc33412c37 -> 7a1ef103a5d94a82d63a579c4287a4d7
+========================================================================
+Received Import Request.
+  Time since last request: 14.325877 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Interfaces.cs
+  artifactKey: Guid(60ecb25c2966d6544a4c7ae61a92f009) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Interfaces.cs using Guid(60ecb25c2966d6544a4c7ae61a92f009) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '1185da3462631540a25345766041968a') in 0.003909 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 21.567362 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DataStructures.cs
+  artifactKey: Guid(7a1b3ab443ab9f14aab9cbb82e71df53) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DataStructures.cs using Guid(7a1b3ab443ab9f14aab9cbb82e71df53) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '3146f77fb97bfb3cd50b64322b0ffe6e') in 0.001313 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.612374 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Unit.cs
+  artifactKey: Guid(04025be66e6105f46bfcaf867a1b5a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Unit.cs using Guid(04025be66e6105f46bfcaf867a1b5a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '431d1812665b6345689fdf07f9ae0963') in 0.001140 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 20.320859 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UnitManager.cs
+  artifactKey: Guid(f3975be0dc2ae10409fdac60019f8900) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UnitManager.cs using Guid(f3975be0dc2ae10409fdac60019f8900) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '47adb9fa4a71122a150f127cc11a24a5') in 0.001205 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 7.242685 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UnitManager.cs
+  artifactKey: Guid(f3975be0dc2ae10409fdac60019f8900) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/UnitManager.cs using Guid(f3975be0dc2ae10409fdac60019f8900) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'c27f2159be8a8018e453c353b1cc29bb') in 0.000948 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 8.618256 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/SkillConfig.cs
+  artifactKey: Guid(72d3d2890a22b204daa303407e4d7240) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/SkillConfig.cs using Guid(72d3d2890a22b204daa303407e4d7240) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '27da5ae1780bbe93c2648a7936b36b18') in 0.001006 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 11.992799 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Ability.cs
+  artifactKey: Guid(82d9a7fcead7a254fbaa4956be916815) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Ability.cs using Guid(82d9a7fcead7a254fbaa4956be916815) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '25ff47507ffc8f29c618d3379362abb8') in 0.001189 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 109.862431 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Ability.cs
+  artifactKey: Guid(82d9a7fcead7a254fbaa4956be916815) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Ability.cs using Guid(82d9a7fcead7a254fbaa4956be916815) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '4a8dc704a955753ac21165f158f50243') in 0.000650 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 26.040931 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AbilityManager.cs
+  artifactKey: Guid(a18bf25f8eb6e8b4394d5b3730695e46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AbilityManager.cs using Guid(a18bf25f8eb6e8b4394d5b3730695e46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '9524eec6ffaf88f9b58b1c179a736a1f') in 0.000811 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 35.810848 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageCalculator.cs
+  artifactKey: Guid(bc04d8695fafbe74393f688ae00728b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/DamageCalculator.cs using Guid(bc04d8695fafbe74393f688ae00728b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'b82ff0fa86b539012d8903c8488c2b66') in 0.000705 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 25.799207 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/CombatSystem.cs
+  artifactKey: Guid(db49b5abfb9c01c49b116719d97ec246) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/CombatSystem.cs using Guid(db49b5abfb9c01c49b116719d97ec246) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '2a2e13cccfd40cf12ced0ebd6e979f6b') in 0.000732 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 16.130510 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffect.cs
+  artifactKey: Guid(d985444902800314a81612b578ea0b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffect.cs using Guid(d985444902800314a81612b578ea0b2c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'bdc6000f2ee391ab4ab5563386b0e6b5') in 0.000657 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 127.077229 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/NewBehaviourScript.cs
+  artifactKey: Guid(a9b11ed11bafea24d8447b5f68fc270a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/NewBehaviourScript.cs using Guid(a9b11ed11bafea24d8447b5f68fc270a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '24188434761e871d8c967e355431c4cd') in 0.001047 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 2.237964 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffectManager.cs
+  artifactKey: Guid(a9b11ed11bafea24d8447b5f68fc270a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/StatusEffectManager.cs using Guid(a9b11ed11bafea24d8447b5f68fc270a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '356cf662bddb249772d0902452c7b76a') in 0.001040 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 68.472440 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AIController.cs
+  artifactKey: Guid(1e4e345f6140d704e885dc09d6fb68ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/AIController.cs using Guid(1e4e345f6140d704e885dc09d6fb68ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '5bc7e89f95b47506c7f04194e3f7eb25') in 0.001031 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 1562.208717 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/ObjectPool.cs
+  artifactKey: Guid(8eb77704495d3154882b7f1af4237a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/ObjectPool.cs using Guid(8eb77704495d3154882b7f1af4237a42) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'e32a79d8e0e2b2f82ff6a79f96d2f6f8') in 0.000627 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 207.365609 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Unit.cs
+  artifactKey: Guid(04025be66e6105f46bfcaf867a1b5a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Unit.cs using Guid(04025be66e6105f46bfcaf867a1b5a70) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: '8fffe23c003d4b9074b8623369876fc4') in 0.000659 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 3.806993 seconds.
+  path: Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Enums.cs
+  artifactKey: Guid(a16d8e5609560fb42af1c085ab1a855b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/GameFramework/UnityGameFramework-master/Scripts/Runtime/RPGSystem/Enums.cs using Guid(a16d8e5609560fb42af1c085ab1a855b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 12 workers.
+ -> (artifact id: 'b10b0ed07ddcb25b67f1e26b5d20c269') in 0.000706 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.769 seconds
+Native extension for WindowsStandalone target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.417 seconds
+Domain Reload Profiling: 3183ms
+	BeginReloadAssembly (162ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (28ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (37ms)
+	LoadAllAssembliesAndSetupDomain (528ms)
+		LoadAssemblies (590ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (36ms)
+			TypeCache.Refresh (14ms)
+				TypeCache.ScanAssembly (4ms)
+			ScanForSourceGeneratedMonoScriptInfo (11ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (2417ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (466ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (312ms)
+			ProcessInitializeOnLoadMethodAttributes (25ms)
+			AfterProcessingInitializeOnLoad (9ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+Refreshing native plugins compatible for Editor in 14.67 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3718 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 25 unused Assets / (31.1 KB). Loaded Objects now: 4263.
+Memory consumption went from 130.7 MB to 130.7 MB.
+Total: 3.378100 ms (FindLiveObjects: 0.317100 ms CreateObjectMapping: 0.206700 ms MarkObjects: 2.778500 ms  DeleteObjects: 0.073900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:scripting/monoscript/fileName/DamageCalculator.cs: 8bb341993930b86e5c2b91d380671f35 -> 
+  custom:scripting/monoscript/fileName/AIController.cs: 9d2c5922049f13f4bcb1ded2b2455b35 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:scripting/monoscript/fileName/NewBehaviourScript.cs: 97b1b01b9f07bbd812e01ede4acdb3a1 -> 
+  custom:scripting/monoscript/fileName/Projectiles.cs: 610de3e750e242479d02359afe5a3d82 -> 
+  custom:scripting/monoscript/fileName/VFXManager.cs: f162eb3d787f8aae00f56db935e0c1cd -> 
+  custom:scripting/monoscript/fileName/Summon.cs: 3f4d66837a09e4daa1ebf684546757ee -> 
+  custom:scripting/monoscript/fileName/ResistanceSystem.cs: aaa895942ba482e8f50cb3a70db63cf0 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:scripting/monoscript/fileName/HealthBar.cs: 7591c4220b31557ad57bf2d9f3150e89 -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:scripting/monoscript/fileName/StatusEffectSystem.cs: 6b4e9be90412098449d11ef38e2a38de -> 
+  custom:scripting/monoscript/fileName/Unit.cs: a5778db800f163df72393b7a20d289f8 -> e5bbf3d95f6645a88ab2a0c721f2826a
+  custom:scripting/monoscript/fileName/AbilityTypes.cs: f33da8aa34cdd0e10bae0daca8f6cdc3 -> 
+  custom:scripting/monoscript/fileName/Utilities.cs: c99b792cac65879e7f42dabe9ef63524 -> 
+  custom:scripting/monoscript/fileName/SkillConfigs.cs: 9cec016343a5063a54ab3ea3d7c2f9f8 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:scripting/monoscript/fileName/Configs.cs: ec8307bfe75871c3e123b17af4817b45 -> 
+  custom:scripting/monoscript/fileName/StatusEffects.cs: e18fb7de8ca80a09ad090ba276ba4168 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:scripting/monoscript/fileName/States.cs: 380dd4846c7a470c0941ad747036eaf1 -> 
+  custom:scripting/monoscript/fileName/SkillBar.cs: c0e07925d67be55eab1fc97e88abc377 -> 
+  custom:scripting/monoscript/fileName/BuffConfigs.cs: b502612b7c3b8a3d3baf2929bc683dce -> 
+  custom:scripting/monoscript/fileName/AbilitySystem.cs: ce87557c6bd9015c08f467d2bc2c540f -> 
+  custom:scripting/monoscript/fileName/DOTSystem.cs: 2188f84bababec86541dece6bb624bcc -> 
+  custom:scripting/monoscript/fileName/Behaviors.cs: fae52348b52d54c54a928d37ff68f1ba -> 
+  custom:scripting/monoscript/fileName/Enemy.cs: 5d3a51490f0c18320ffb8d298fdd8980 -> 
+  custom:scripting/monoscript/fileName/BuffDisplay.cs: f73e92c424f070f436252d12677de644 -> 
+  custom:scripting/monoscript/fileName/Interfaces.cs: c35d4e990ea578ebda5a570fc6acc35b -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:scripting/monoscript/fileName/EffectTypes.cs: df1a665ceee9bd1e8552ee009835d626 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:scripting/monoscript/fileName/Enums.cs: 149488fd09c30bb048ce0b6d97374be9 -> 
+  custom:scripting/monoscript/fileName/Player.cs: 0f9035972ec85543ea07920c451edeab -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 

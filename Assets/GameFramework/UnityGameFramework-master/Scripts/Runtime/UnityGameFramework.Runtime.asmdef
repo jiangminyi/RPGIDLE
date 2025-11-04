@@ -1,0 +1,6 @@
+{
+    "name": "UnityGameFramework.Runtime",
+    "references": ["GUID:4c25c05f410a3a447a75c3b0909152ef"],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}
